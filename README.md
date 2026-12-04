@@ -112,12 +112,12 @@ FAKE POD NANO PRO 是 OSPTEK 推出的口袋 Hi-Fi 开发套件，本仓库对�
 
 ### TF 卡资源
 
-TF 卡格式化为 FAT32，把仓库 [`tfcard/`](tfcard) 下的各文件夹直接复制到 TF 卡根目录（不要再套一层文件夹）。出于版权原因，资源包中的 `music/`、`playlist/`、`nsf/` 为空目录，请自行放入音乐和 NSF 文件：
+TF 卡格式化为 FAT32，把仓库 [`tfcard/`](tfcard) 下的各文件夹直接复制到 TF 卡根目录（不要再套一层文件夹）。`music/AI/` 附带为本机定制的试听曲和同步歌词，说明见 [`tfcard/txt/曲目说明与声明.txt`](tfcard/txt/曲目说明与声明.txt)。出于版权原因，`nsf/` 仍为空目录，请自行放入 NSF 文件：
 
 | 目录 | 内容 |
 | :--- | :--- |
-| `music/` | 音乐（MP3、FLAC），按专辑或歌单分为一级子文件夹 |
-| `playlist/` | 歌单，由设备生成 |
+| `music/` | 音乐（MP3、FLAC），按专辑或歌单分为一级子文件夹。内置 `AI/` 试听曲 |
+| `playlist/` | 歌单。内置 `AI.npl`，设备也可以再生成 |
 | `fonts/` | 与固件配套的字体 |
 | `mjpeg/` | MJPEG 动画与 AVI 视频（MJPEG 视频 + AAC / MP3 音频，460 × 460，目标 30 fps） |
 | `pic/` | JPG 图片，建议 460 × 460、baseline JPG |
